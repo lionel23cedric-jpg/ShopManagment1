@@ -1,0 +1,11 @@
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Shared\bin\Debug\net9.0\AheraTaera.Shared.deps.json
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Shared\bin\Debug\net9.0\AheraTaera.Shared.dll
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Shared\bin\Debug\net9.0\AheraTaera.Shared.pdb
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Shared\obj\Debug\net9.0\AheraTaera.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Shared\obj\Debug\net9.0\AheraTaera.Shared.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Shared\obj\Debug\net9.0\AheraTaera.Shared.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Shared\obj\Debug\net9.0\AheraTaera.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Shared\obj\Debug\net9.0\AheraTaera.Shared.dll
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Shared\obj\Debug\net9.0\refint\AheraTaera.Shared.dll
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Shared\obj\Debug\net9.0\AheraTaera.Shared.pdb
+C:\Users\Lenovo\Desktop\SWD604\AheraTaera.Shared\obj\Debug\net9.0\ref\AheraTaera.Shared.dll
